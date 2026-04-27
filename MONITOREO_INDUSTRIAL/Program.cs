@@ -21,6 +21,13 @@
         }
         return false; // Todo normal
     }
+    // Añadir al bloque de métodos:
+
+    // Paso por referencia (modifica la variable original en memoria)
+    static void CalibrarSensor(ref double temperatura, double ajuste)
+    {
+    temperatura += ajuste;
+    }
 
     static void Main()
     {
@@ -36,5 +43,11 @@
         {
             Console.WriteLine("Estado del motor: Operativo y estable.");
         }
+        // En el método Main(), agregar al final:
+    Console.WriteLine("\n--- Modo Calibración ---");
+    double ajusteTecnico = 2.5;
+    // Usamos 'ref' para indicar que lecturaSensor cambiará
+    CalibrarSensor(ref lecturaSensor, ajusteTecnico); 
+    Console.WriteLine($"Temperatura tras calibración de +{ajusteTecnico}°C: {lecturaSensor}°C");
     }
 }
