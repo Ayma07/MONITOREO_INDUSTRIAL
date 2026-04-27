@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MONITOREO_INDUSTRIAL/1.0.0": {
+        "runtime": {
+          "MONITOREO_INDUSTRIAL.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MONITOREO_INDUSTRIAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
